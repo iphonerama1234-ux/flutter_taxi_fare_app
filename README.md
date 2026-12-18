@@ -2,15 +2,20 @@ Flutter Taxi Fare App (แอปคำนวณค่าโดยสารแท
 โปรเจ็กต์แอปพลิเคชันคำนวณค่าโดยสารแท็กซี่มิเตอร์ พัฒนาด้วย Flutter ออกแบบในรูปแบบหน้าจอมือถือ (Mobile Layout) โทนสีแดง
 📸 ตัวอย่างหน้าจอแอป (Screenshots)
 1. หน้า Splash Screen
+   
     <img width="298" height="747" alt="p1" src="https://github.com/user-attachments/assets/914c939a-d054-4225-b9a5-5452ca54a7eb" />
 
 2. หน้ากรอกข้อมูลเริ่มต้น
+
+   
    <img width="452" height="675" alt="p2" src="https://github.com/user-attachments/assets/56fabc14-81e1-4edc-a6cb-a5b907029c1c" />
    
 3. หน้าแจ้งเตือน (Validate)
+   
    <img width="1356" height="992" alt="p3" src="https://github.com/user-attachments/assets/d17d6a2b-594b-4f8e-a5e3-38d1dd8e1a6c" />
 
 4. หน้าแสดงผลลัพธ์
+   
    <img width="508" height="779" alt="p4" src="https://github.com/user-attachments/assets/0febb3eb-c695-4a67-8216-3bf46b2c0df4" />
  
 ✨ ฟีเจอร์หลัก
