@@ -1,20 +1,90 @@
-Flutter Car Installment App (แอปคำนวณงวดรถ)โปรเจ็กต์แอปพลิเคชันคำนวณค่างวดรถยนต์ พัฒนาด้วย Flutter ออกแบบในรูปแบบหน้าจอมือถือ (Mobile Layout) โทนสีแดง
+Flutter Taxi Fare App (แอปคำนวณค่าโดยสารแท็กซี่)
+โปรเจ็กต์แอปพลิเคชันคำนวณค่าโดยสารแท็กซี่มิเตอร์ พัฒนาด้วย Flutter ออกแบบในรูปแบบหน้าจอมือถือ (Mobile Layout) โทนสีแดง
 📸 ตัวอย่างหน้าจอแอป (Screenshots)
-1. หน้า Splash Screen<img width="295" height="690" alt="png1" src="https://github.com/user-attachments/assets/27838a0a-f315-48dc-b8ff-2d41156f7f19" />
+1. หน้า Splash Screen
+    <img width="298" height="747" alt="p1" src="https://github.com/user-attachments/assets/914c939a-d054-4225-b9a5-5452ca54a7eb" />
 
-2. หน้ากรอกข้อมูลเริ่มต้น<img width="422" height="992" alt="png2" src="https://github.com/user-attachments/assets/2ea85098-b5fc-4ba7-aa9c-464b6aa89639" />
+2. หน้ากรอกข้อมูลเริ่มต้น
+   <img width="452" height="675" alt="p2" src="https://github.com/user-attachments/assets/56fabc14-81e1-4edc-a6cb-a5b907029c1c" />
+   
+3. หน้าแจ้งเตือน (Validate)
+   <img width="1356" height="992" alt="p3" src="https://github.com/user-attachments/assets/d17d6a2b-594b-4f8e-a5e3-38d1dd8e1a6c" />
 
-3. หน้าแจ้งเตือน (Validate)<img width="1518" height="996" alt="png3" src="https://github.com/user-attachments/assets/8ba65deb-d4d8-4d8d-95d3-8f809affbc0e" />
+4. หน้าแสดงผลลัพธ์
+   <img width="508" height="779" alt="p4" src="https://github.com/user-attachments/assets/0febb3eb-c695-4a67-8216-3bf46b2c0df4" />
+ 
+✨ ฟีเจอร์หลัก
 
-4. หน้าแสดงผลลัพธ์<img width="422" height="978" alt="png4" src="https://github.com/user-attachments/assets/e3694612-c409-4b92-9195-bd885cf1cb2a" />
+Splash Screen (SplashScreenUi): แสดงหน้าจอเริ่มต้นเป็นเวลา 3 วินาที แล้วเปลี่ยนไปหน้าคำนวณแบบย้อนกลับไม่ได้
 
-    ✨ ฟีเจอร์หลักSplash Screen (SplashScreenUi): แสดงหน้าจอเริ่มต้นเป็นเวลา 3 วินาที แล้วเปลี่ยนไปหน้าคำนวณแบบย้อนกลับไม่ได้Car Input & Calculator (CarInputUi):กรอกราคารถ (บาท), เงินดาวน์ (%), เลือกระยะเวลาผ่อน (24, 36, 48, 60, 72, 84 เดือน) และดอกเบี้ย (% ต่อปี)ตรวจสอบข้อมูลก่อนคำนวณ (Validation) พร้อมแจ้งเตือนด้วย SnackBar สีแดงปุ่ม ยกเลิก สำหรับล้างข้อมูลและรีเซ็ตกลับเป็นค่าเริ่มต้นแสดงผลค่างวดรถต่อเดือนในกล่องสรุปด้านล่าง
-   🧮 สูตรการคำนวณ$\text{เงินดาวน์} = \text{ราคารถ} \times \frac{\text{เงินดาวน์ (\%)}}{100}$$\text{ยอดจัด} = \text{ราคารถ} - \text{เงินดาวน์}$$\text{ดอกเบี้ยทั้งหมด} = \text{ยอดจัด} \times \left(\frac{\text{ดอกเบี้ย (\%)}}{100}\right) \times \left(\frac{\text{ระยะเวลาผ่อน (เดือน)}}{12}\right)$$\text{ค่างวดรถ (บาท/เดือน)} = \frac{\text{ยอดจัด} + \text{ดอกเบี้ยทั้งหมด}}{\text{ระยะเวลาผ่อน (เดือน)}}$
-   📁 โครงสร้างโฟลเดอร์lib/
-├── main.dart                     # จุดเริ่มต้นของแอป
-└── views/
-    ├── splash_screen_ui.dart     # หน้าจอเริ่มต้น (Splash Screen)
-    └── car_input_ui.dart         # หน้าจอคำนวณค่างวดรถ<img width="295" height="690" alt="png1" src="https://github.com/user-attachments/assets/1f06a4fc-4cc9-42bd-8590-ca744b79c3e9" />
+Taxi Fare Calculator (TaxiFareUi):
 
-🚀 วิธีรันโปรเจ็กต์flutter pub get
+กรอกระยะทาง (กิโลเมตร) และเวลารถติด (นาที)
+
+ตรวจสอบข้อมูลก่อนคำนวณ (Validation) พร้อมแจ้งเตือนด้วย SnackBar สีแดง
+
+ปุ่ม ยกเลิก สำหรับล้างข้อมูลและรีเซ็ตกลับเป็นค่าเริ่มต้น
+
+แสดงผลค่าโดยสารแท็กซี่รวมในกล่องสรุปด้านล่าง
+
+Custom Taxi Widget (RedTaxiIllustration): วิดเจ็ตวาดภาพรถแท็กซี่โทนสีแดงด้วย CustomPaint โดยไม่ต้องพึ่งไฟล์รูปภาพภายนอก
+
+🧮 สูตรและอัตราการคำนวณค่าโดยสาร
+กิโลเมตรที่ 1 (เริ่มต้น): $35.00$ บาท
+กิโลเมตรที่ 2 – 10: กิโลเมตรละ $6.50$ บาท
+กิโลเมตรที่ 10 – 20: กิโลเมตรละ $7.00$ บาท
+กิโลเมตรที่ 20 – 40: กิโลเมตรละ $8.00$ บาท
+กิโลเมตรที่ 40 – 60: กิโลเมตรละ $8.50$ บาท
+กิโลเมตรที่ 60 – 80: กิโลเมตรละ $9.00$ บาท
+ระยะทางเกิน 80 กม. ขึ้นไป: กิโลเมตรละ $10.50$ บาท
+ค่ารถติด: นาทีละ $3.00$ บาท
+$$\text{ค่าโดยสารรวม} = \text{ค่าโดยสารตามระยะทาง} + (\text{เวลารถติด (นาที)} \times 3.00)$$
+
+📂 โครงสร้างโฟลเดอร์
+
+lib/
+├── main.dart                     # จุดเริ่มต้นของแอป และกำหนดธีมสีแดง
+├── views/
+│   ├── splash_screen_ui.dart     # หน้าจอเริ่มต้น (Splash Screen)
+│   └── taxi_fare_ui.dart         # หน้าจอคำนวณค่าโดยสารแท็กซี่
+└── widgets/
+    └── red_taxi_widget.dart      # วิดเจ็ตวาดภาพรถแท็กซี่สีแดง
+🎨 Design Reference (Figma)
+
+Project - flutter_taxi_fare_app
+
+🚀 วิธีรันโปรเจกต์
+
+ติดตั้ง dependencies:
+
+flutter pub get
+
+
+รันแอปพลิเคชัน:
+
 flutter run
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
